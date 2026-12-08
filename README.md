@@ -1,6 +1,6 @@
 # RTX Vision Pipeline
 
-A production image-enhancement pipeline tuned for **RTX 5070 Ti / 5080 / 5090** (also runs on 4090). Background removal + super-resolution + generative repainting + automated quality gating, with a watchdog/supervisor stack so it survives crashes and reboots.
+An unattended image-enhancement pipeline tuned for **RTX 5070 Ti / 5080 / 5090** (also runs on 4090). Background removal + super-resolution + generative repainting + automated quality gating, with a watchdog/supervisor stack so it survives crashes and reboots.
 
 ## What it does
 
@@ -58,7 +58,7 @@ Total resident: ~6 GB (BiRefNet + AuraSR + CLIP). FLUX loads on demand. Comforta
 
 ## Why this is interesting
 
-**Most "enhance my image" tools are toys.** They run one model on one image at a time, fail silently, and require a babysitter. This pipeline:
+Single-model enhancement scripts tend to fail silently and need supervision. This pipeline:
 
 - **Routes by source kind** — a clean catalog photo gets BiRefNet+AuraSR; a collage gets a hard reject and branded fallback. No FLUX hallucinating wrong products.
 - **Cleans text overlays** with OpenCV Telea inpaint over OCR-detected regions before reject.
@@ -66,7 +66,7 @@ Total resident: ~6 GB (BiRefNet + AuraSR + CLIP). FLUX loads on demand. Comforta
 - **Runs in parallel** — dual workers (A + B) under a singleton lock, processing independent jobs.
 - **Quality-gates output** — automated checks for text density, structural integrity, watermark presence, before release.
 
-It's the difference between a hobbyist script and a system that drains 250 images per batch unattended overnight.
+It is built to work through a backlog in batches overnight without supervision.
 
 ## Module map
 
@@ -110,7 +110,7 @@ Build whatever queue you want — the runners are pure functions. A reference Fa
 ## Getting started
 
 ```bash
-git clone https://github.com/<username>/rtx-vision-pipeline.git
+git clone https://github.com/thron-j/rtx-vision-pipeline.git
 cd rtx-vision-pipeline
 pip install -r requirements.txt   # see scripts/ headers for exact pins
 
@@ -139,7 +139,7 @@ Watch out for:
 
 ## Status
 
-Production-grade. Has drained tens of thousands of images on a 5070 Ti box across multiple operators. Active development.
+Used to process product-image backlogs on a single RTX 5070 Ti workstation. Maintained as a reference implementation.
 
 ## License
 

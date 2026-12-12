@@ -2,6 +2,8 @@
 
 An unattended image-enhancement pipeline tuned for **RTX 5070 Ti / 5080 / 5090** (also runs on 4090). Background removal + super-resolution + generative repainting + automated quality gating, with a watchdog/supervisor stack so it survives crashes and reboots.
 
+**Community:** [Join the JE Horizon Discord][je-horizon-discord] for questions, benchmarks, and early access.
+
 ## What it does
 
 Takes raw product/portrait/asset photos and produces clean, white-background, watermarked, 2000×2000 enhanced versions — at scale, unattended, on consumer hardware. Designed to drain a backlog of thousands of images without human supervision.
@@ -160,3 +162,7 @@ Credit for the original repository material.
   note = {Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)}
 }
 ```
+
+Questions or feedback? [Join the JE Horizon Discord][je-horizon-discord].
+
+[je-horizon-discord]: https://discord.gg/PtuHZDv5ju

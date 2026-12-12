@@ -144,3 +144,19 @@ Used to process product-image backlogs on a single RTX 5070 Ti workstation. Main
 ## License
 
 Personal and research use. Commercial deployment requires contact.
+
+## Attribution
+
+Credit for the original repository material.
+
+> Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)
+
+```bibtex
+@misc{jarvis2026rtxvisionpipeline,
+  author = {Jarvis, Thomas D.},
+  title = {RTX Vision Pipeline},
+  year = {2026},
+  url = {https://github.com/thron-j/rtx-vision-pipeline},
+  note = {Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)}
+}
+```

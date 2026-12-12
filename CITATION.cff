@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: Please use this citation when referencing the material in this repository.
+title: RTX Vision Pipeline
+authors:
+- family-names: Jarvis
+  given-names: Thomas D.
+  affiliation: JE Horizon LLC
+  website: https://jehorizon.com
+repository-code: https://github.com/thron-j/rtx-vision-pipeline
+url: https://github.com/thron-j/rtx-vision-pipeline
